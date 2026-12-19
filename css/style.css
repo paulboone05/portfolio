@@ -62,6 +62,23 @@ main section {
     scroll-margin-top: 100px;
 }
 
+main h2 {
+    font-family: var(--font-titre);
+    font-size: 2rem;
+    margin-bottom: 30px;
+    display: inline-block;
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 6px;
+}
+
+main h3 {
+    font-family: var(--font-titre);
+    font-size: 1.15rem;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent);
+}
+
 
 /* ========== HEADER ========== */
 header {
@@ -222,7 +239,6 @@ header nav a:hover {
     border-bottom: var(--bordure);
     padding: 14px 25px;
     font-family: var(--font-titre);
-    text-transform: uppercase;
     font-weight: 700;
 }
 
@@ -242,15 +258,6 @@ header nav a:hover {
 
 /* ========== COMPETENCES ========== */
 
-main h2 {
-    font-family: var(--font-titre);
-    font-size: 2rem;
-    margin-bottom: 30px;
-    display: inline-block;
-    border-bottom: 3px solid var(--accent);
-    padding-bottom: 6px;
-}
-
 .grille-competences {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -263,14 +270,6 @@ main h2 {
     border-radius: var(--rayon);
     box-shadow: var(--ombre);
     padding: 25px;
-}
-
-.carte-competences h3 {
-    font-family: var(--font-titre);
-    font-size: 1.15rem;
-    margin-bottom: 18px;
-    padding-bottom: 10px;
-    border-bottom: 2px solid var(--accent);
 }
 
 .liste-pastille {
@@ -340,6 +339,42 @@ main h2 {
     margin: 4px 0 10px;
 }
 
+/* ========== EXPERIENCES ========== */
+
+.grille-experiences {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.carte-experiences {
+    background-color: var(--carte);
+    border: var(--bordure);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    padding: 25px;
+}
+
+.carte-experiences h3 {
+    font-family: var(--font-titre);
+    margin-bottom: 14px;
+}
+
+.liste-animateur {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.liste-acquis {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
 /* ========== MOBILE ========== */
 
 @media (max-width: 768px) {
@@ -386,11 +421,11 @@ main h2 {
         font-size: 0.85rem;
     }
 
-    #competences {
-        scroll-margin-top: 165px;
+    .grille-competences {
+        grid-template-columns: 1fr;
     }
 
-    .grille-competences {
+    .grille-competences, .grille-experiences {
         grid-template-columns: 1fr;
     }
 }
