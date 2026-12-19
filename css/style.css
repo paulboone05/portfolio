@@ -8,10 +8,15 @@
     --gris: #64748B;
 
     /* Ombres */
-    --ombre: 6px 6px 0 #111827;
+    --ombre: 0 10px 25px rgba(17, 24, 39, 0.05);
+    --ombre-legere: 0 4px 12px rgba(17, 24, 39, 0.06);
 
-    /* Bordures */
-    --bordure: 2px solid var(--texte);
+    /* Bordures et arrondis */
+    --bordure: 1px solid #CBD5E1;
+    --rayon: 16px;
+
+    /* Style écriture */
+    --font-titre: "Space Grotesk", sans-serif;
 }
 
 /* ========== BASES ========== */
@@ -73,7 +78,7 @@ header .header {
 
 header .logo {
     font-size: 24px;
-    font-family: "Roboto Mono", monospace;
+    font-family: var(--font-titre);
     font-weight: 700;
     text-transform: uppercase;
     position: relative;
@@ -104,24 +109,23 @@ header .logo:hover::before {
 
 header nav {
     display: flex;
-    gap: 25px;
-    text-transform: uppercase;
+    gap: 10px;
     font-size: 20px;
-    font-family: "Roboto Mono", monospace;
+    font-family: var(--font-titre);
     font-weight: 700;
 }
 
 header nav a {
-    text-decoration: underline;
-    text-decoration-color: transparent;
-    text-decoration-thickness: 3px;
-    text-underline-offset: 8px;
-    transition: all 0.3s ease-out;
+    padding: 8px 16px;
+    border: 1.5px solid transparent;
+    border-radius: 999px;
+    transition: all 0.2s ease;
 }
 
 header nav a:hover {
-    color: var(--fond);
-    text-decoration-color: var(--fond);
+    color: var(--texte);
+    background-color: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.75);
     transform: scale(1.1);
 }
 
@@ -135,22 +139,26 @@ header nav a:hover {
 }
 
 .presentation-gauche .badge{
-    text-transform: uppercase;
     display: inline-block;
     background-color: var(--carte);
     border: var(--bordure);
-    box-shadow: 4px 4px var(--texte);
-    padding: 15px;
-    font-family: "Roboto Mono", monospace;
+    box-shadow: var(--ombre-legere);
+    padding: 8px 16px;
+    font-family: var(--font-titre);
+    border-radius: 999px;
+    font-size: 1.2rem;
 }
 
 .presentation-gauche h1 {
-    text-transform: uppercase;
-    font-size: 4rem;
+    font-size: 3.5rem;
     line-height: 1.1;
     margin-top: 25px;
     margin-bottom: 25px;
-    font-family: "Roboto Mono", monospace;
+    font-family: var(--font-titre);
+}
+
+.texte-accent {
+    color: #3B82F6;
 }
 
 .presentation-gauche .description {
@@ -168,9 +176,12 @@ header nav a:hover {
     display: inline-block;
     background-color: var(--accent);
     border: var(--bordure);
-    box-shadow: 4px 4px var(--texte);
-    padding: 10px;
-    font-family: "Roboto Mono", monospace;
+    box-shadow: var(--ombre-legere);
+    padding: 12px 22px;
+    font-family: var(--font-titre);
+    border-radius: 10px;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .presentation-gauche .bouton-accent:hover {
@@ -181,9 +192,12 @@ header nav a:hover {
     display: inline-block;
     background-color: var(--carte);
     border: var(--bordure);
-    box-shadow: 4px 4px var(--texte);
-    padding: 10px;
-    font-family: "Roboto Mono", monospace;
+    box-shadow: var(--ombre-legere);
+    padding: 12px 22px;
+    font-family: var(--font-titre);
+    border-radius: 10px;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .presentation-gauche .bouton:hover {
@@ -194,13 +208,15 @@ header nav a:hover {
     background-color: var(--carte);
     border: var(--bordure);
     box-shadow: var(--ombre);
+    border-radius: var(--rayon);
+    overflow: hidden;
 }
 
 .presentation-droite .badge-profil {
     background-color: var(--accent);
     border-bottom: var(--bordure);
-    padding: 10px;
-    font-family: "Roboto Mono", monospace;
+    padding: 14px 25px;
+    font-family: var(--font-titre);
     text-transform: uppercase;
     font-weight: 700;
 }
@@ -234,7 +250,7 @@ header nav a:hover {
     header nav {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 10px 18px;
+        gap: 6px 8px;
         font-size: 14px;
     }
 
