@@ -57,6 +57,11 @@ main {
     padding: 60px 40px;
 }
 
+main section {
+    margin-top: 90px;
+    scroll-margin-top: 100px;
+}
+
 
 /* ========== HEADER ========== */
 header {
@@ -237,11 +242,6 @@ header nav a:hover {
 
 /* ========== COMPETENCES ========== */
 
-#competences {
-    margin-top: 90px;
-    scroll-margin-top: 100px;
-}
-
 main h2 {
     font-family: var(--font-titre);
     font-size: 2rem;
@@ -291,6 +291,53 @@ main h2 {
 
 .pastille-en-cours {
     background-color: var(--accent);
+}
+
+/* ========== FORMATIONS ========= */
+
+.timeline {
+    border-left: 3px solid var(--accent);
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.etape {
+    background-color: var(--carte);
+    border: var(--bordure);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    padding: 25px;
+    position: relative;
+}
+
+.etape::before {
+    content: "";
+    position: absolute;
+    left: -38px;
+    top: 28px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--accent);
+    border: 3px solid var(--fond);
+}
+
+.date {
+    display: inline-block;
+    background-color: rgba(96, 165, 250, 0.2);
+    color: #1D4ED8; padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.lieu {
+    color: var(--gris);
+    font-weight: 500;
+    margin: 4px 0 10px;
 }
 
 /* ========== MOBILE ========== */
