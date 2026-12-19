@@ -235,16 +235,83 @@ header nav a:hover {
     border-bottom: none;
 }
 
+/* ========== COMPETENCES ========== */
+
+#competences {
+    margin-top: 90px;
+    scroll-margin-top: 100px;
+}
+
+main h2 {
+    font-family: var(--font-titre);
+    font-size: 2rem;
+    margin-bottom: 30px;
+    display: inline-block;
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 6px;
+}
+
+.grille-competences {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.carte-competences {
+    background-color: var(--carte);
+    border: var(--bordure);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    padding: 25px;
+}
+
+.carte-competences h3 {
+    font-family: var(--font-titre);
+    font-size: 1.15rem;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent);
+}
+
+.liste-pastille {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.pastille {
+    background-color: var(--fond);
+    border: var(--bordure);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.pastille-en-cours {
+    background-color: var(--accent);
+}
+
 /* ========== MOBILE ========== */
+
 @media (max-width: 768px) {
     main {
         padding: 35px 20px;
     }
 
+    main section {
+        scroll-margin-top: 180px;
+    }
+
     header .header {
         flex-direction: column;
-        gap: 12px;
-        padding: 14px 20px;
+        gap: 8px;
+        padding: 10px 15px;
+    }
+
+    header .logo {
+        font-size: 20px;
     }
 
     header nav {
@@ -252,6 +319,10 @@ header nav a:hover {
         justify-content: center;
         gap: 6px 8px;
         font-size: 14px;
+    }
+
+    header nav a {
+        padding: 4px 10px;
     }
 
     #presentation {
@@ -266,5 +337,13 @@ header nav a:hover {
     .presentation-gauche .badge {
         padding: 8px 12px;
         font-size: 0.85rem;
+    }
+
+    #competences {
+        scroll-margin-top: 165px;
+    }
+
+    .grille-competences {
+        grid-template-columns: 1fr;
     }
 }
