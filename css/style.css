@@ -289,7 +289,14 @@ header nav a:hover {
 }
 
 .pastille-en-cours {
-    background-color: var(--accent);
+    display: inline-block;
+    background-color: rgba(96, 165, 250, 0.2);
+    color: #1D4ED8;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 10px;
 }
 
 /* ========== FORMATIONS ========= */
@@ -326,7 +333,8 @@ header nav a:hover {
 .date {
     display: inline-block;
     background-color: rgba(96, 165, 250, 0.2);
-    color: #1D4ED8; padding: 4px 12px;
+    color: #1D4ED8;
+    padding: 4px 12px;
     border-radius: 999px;
     font-size: 0.85rem;
     font-weight: 600;
