@@ -438,6 +438,14 @@ header nav a:hover {
     border-radius: 10px;
 }
 
+/* ========== CONTACT ========== */
+
+#contact a {
+    margin-top: 10px;
+    font-size: 50px;
+    font-family: var(--font-titre);
+}
+
 /* ========== MOBILE ========== */
 
 @media (max-width: 768px) {
