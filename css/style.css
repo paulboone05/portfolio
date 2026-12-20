@@ -79,6 +79,38 @@ main h3 {
     border-bottom: 2px solid var(--accent);
 }
 
+.bouton-accent {
+    display: inline-block;
+    background-color: var(--accent);
+    border: var(--bordure);
+    box-shadow: var(--ombre-legere);
+    padding: 12px 22px;
+    font-family: var(--font-titre);
+    border-radius: 10px;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bouton-accent:hover {
+    transform: scale(1.1);
+}
+
+.bouton {
+    display: inline-block;
+    background-color: var(--carte);
+    border: var(--bordure);
+    box-shadow: var(--ombre-legere);
+    padding: 12px 22px;
+    font-family: var(--font-titre);
+    border-radius: 10px;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bouton:hover {
+    transform: scale(1.1);
+}
+
 
 /* ========== HEADER ========== */
 header {
@@ -194,38 +226,6 @@ header nav a:hover {
     gap: 15px;
 }
 
-.presentation-gauche .bouton-accent {
-    display: inline-block;
-    background-color: var(--accent);
-    border: var(--bordure);
-    box-shadow: var(--ombre-legere);
-    padding: 12px 22px;
-    font-family: var(--font-titre);
-    border-radius: 10px;
-    font-weight: 600;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.presentation-gauche .bouton-accent:hover {
-    transform: scale(1.1);
-}
-
-.presentation-gauche .bouton {
-    display: inline-block;
-    background-color: var(--carte);
-    border: var(--bordure);
-    box-shadow: var(--ombre-legere);
-    padding: 12px 22px;
-    font-family: var(--font-titre);
-    border-radius: 10px;
-    font-weight: 600;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.presentation-gauche .bouton:hover {
-    transform: scale(1.1);
-}
-
 .presentation-droite {
     background-color: var(--carte);
     border: var(--bordure);
@@ -292,11 +292,10 @@ header nav a:hover {
     display: inline-block;
     background-color: rgba(96, 165, 250, 0.2);
     color: #1D4ED8;
-    padding: 4px 12px;
+    padding: 6px 14px;
     border-radius: 999px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    margin-bottom: 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
 }
 
 /* ========== FORMATIONS ========= */
@@ -383,6 +382,62 @@ header nav a:hover {
     gap: 10px;
 }
 
+/* ========== PROJETS ========== */
+
+.grille-projets {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 20px;
+}
+.carte-projets {
+    background-color: var(--carte);
+    border: var(--bordure);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.carte-projets p {
+    margin-bottom: 20px;
+}
+
+.carte-projets .bouton,
+.carte-projets .bouton-accent {
+    margin-top: auto;
+}
+
+.bataille_navale {
+    display: block;
+    margin: 15px auto;
+    width: 50%;
+    border-radius: 10px;
+}
+
+.classification {
+    display: block;
+    margin: 15px auto;
+    width: 43%;
+    border-radius: 10px;
+}
+
+.trajet {
+    display: block;
+    margin: 15px auto;
+    width: 50%;
+    border-radius: 10px;
+}
+
+.covoiturage {
+    display: block;
+    margin: 15px auto;
+    width: 55%;
+    border-radius: 10px;
+}
+
 /* ========== MOBILE ========== */
 
 @media (max-width: 768px) {
@@ -429,11 +484,11 @@ header nav a:hover {
         font-size: 0.85rem;
     }
 
-    .grille-competences {
+    .grille-competences, .grille-experiences, .grille-projets {
         grid-template-columns: 1fr;
     }
 
-    .grille-competences, .grille-experiences {
-        grid-template-columns: 1fr;
+    .carte-projets img {
+        width: 90%;
     }
 }
