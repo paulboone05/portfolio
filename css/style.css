@@ -441,9 +441,31 @@ header nav a:hover {
 /* ========== CONTACT ========== */
 
 #contact a {
-    margin-top: 10px;
-    font-size: 50px;
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 2rem;
     font-family: var(--font-titre);
+    overflow-wrap: anywhere;
+}
+
+#contact a:hover {
+    color: #3B82F6;
+}
+
+/* ========== FOOTER ========== */
+
+footer {
+    background-color: var(--accent);
+    border-top: var(--bordure);
+}
+
+footer .footer {
+    max-width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 65px;
 }
 
 /* ========== MOBILE ========== */
@@ -498,5 +520,15 @@ header nav a:hover {
 
     .carte-projets img {
         width: 90%;
+    }
+
+    #contact a {
+        font-size: 1.2rem;
+    }
+
+    footer .footer {
+        flex-direction: column;
+        gap: 8px;
+        padding: 16px 20px;
     }
 }
